@@ -1,0 +1,46 @@
+# PyCharm IDE files
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Pytest
+.pytest_cache/
+
+# Logs
+*.log
+logs/
+
+# Test reports
+reports/
+test-results/
+allure-results/
+allure-report/
+
+# Screenshots and videos
+screenshots/
+videos/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Coverage
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db
